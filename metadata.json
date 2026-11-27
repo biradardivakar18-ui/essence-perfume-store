@@ -1,0 +1,6 @@
+{
+  "name": "Maison Éclipse — Haute Parfumerie",
+  "description": "Single-file luxury fragrance storefront with interactive olfactory pyramid, scent-family filtering, 3D card tilt, quick-view sizing, and persistent shopping bag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
